@@ -58,7 +58,7 @@ aside h2 {
   color: white;
 }
 
-/* Também usamos Grid para colocar os links um abaixo do outro */
+/* usei grid para colocar os links um abaixo do outro */
 nav {
   display: grid;
   grid-template-columns: 1fr;
@@ -116,7 +116,7 @@ button:hover {
   background: #063b82;
 }
 
-/* Três anúncios organizados em uma coluna */
+/* três anúncios organizados em uma coluna */
 .anuncios {
   grid-column: 3;
   grid-row: 2;
@@ -141,7 +141,7 @@ button:hover {
 .cursos { background-color: #075bb8; color: white; }
 .eventos { background-color: #0878d1; color: white; }
 
-/* Área de inscrição em duas colunas */
+/* área de inscrição em duas colunas */
 .formularios {
   grid-column: 1 / 4;
   grid-row: 3;
@@ -169,7 +169,7 @@ input {
   font-size: 15px;
 }
 
-/* As seis imagens ficam em uma grade de três colunas */
+/* as seis imagens ficam em uma grade de três colunas */
 .galeria {
   grid-column: 1 / 4;
   grid-row: 4;
@@ -208,28 +208,4 @@ footer {
 
 footer p {
   margin: 5px;
-}
-
-/* Ajuste para celular */
-@media (max-width: 700px) {
-  .container {
-    grid-template-columns: 1fr;
-  }
-
-  header, aside, main, .anuncios, .formularios, .galeria, footer {
-    grid-column: 1;
-  }
-
-  header { grid-row: 1; }
-  aside { grid-row: 2; }
-  main { grid-row: 3; }
-  .anuncios { grid-row: 4; }
-  .formularios { grid-row: 5; grid-template-columns: 1fr; }
-  .galeria { grid-row: 6; }
-  footer { grid-row: 7; }
-
-  .imagens {
-    grid-template-columns: repeat(2, 1fr);
-    grid-template-rows: repeat(3, 140px);
-  }
 }
